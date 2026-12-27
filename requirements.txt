@@ -43,7 +43,7 @@ pyasn1-modules==0.4.1
 PyAudio==0.2.14
 pycparser==2.22
 pydeck==0.9.1
-pygments==2.18.0
+pygments==2.20.0
 pyOpenSSL==24.2.1
 pyparsing==3.2.0
 python-dateutil==2.9.0.post0
