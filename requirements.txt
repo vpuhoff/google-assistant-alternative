@@ -38,7 +38,7 @@ pathlib2==2.3.7.post1
 pillow==10.4.0
 proto-plus==1.25.0
 pyarrow==18.0.0
-pyasn1==0.6.1
+pyasn1==0.6.4
 pyasn1-modules==0.4.1
 PyAudio==0.2.14
 pycparser==2.22
