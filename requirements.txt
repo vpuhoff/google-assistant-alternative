@@ -64,6 +64,6 @@ tornado==6.4.1
 typing-extensions==4.12.2
 tzdata==2024.2
 uritemplate==4.1.1
-urllib3==1.26.20
+urllib3==2.8.0
 urllib3-secure-extra==0.1.0
 watchdog==5.0.3
